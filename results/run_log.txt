@@ -1,0 +1,36 @@
+serial   n=1e+06 done
+parallel n=1e+06 p=1 done
+parallel n=1e+06 p=2 done
+parallel n=1e+06 p=4 done
+parallel n=1e+06 p=8 done
+serial   n=1e+07 done
+parallel n=1e+07 p=1 done
+parallel n=1e+07 p=2 done
+parallel n=1e+07 p=4 done
+parallel n=1e+07 p=8 done
+serial   n=1e+08 done
+parallel n=1e+08 p=1 done
+parallel n=1e+08 p=2 done
+parallel n=1e+08 p=4 done
+parallel n=1e+08 p=8 done
+
+=== Performance metrics (median times) ===
+        n  p    T_S    T_P  speedup  efficiency   cost  overhead  serial_fraction
+  1000000  1 0.0010 0.0115   0.0885      0.0885 0.0115    0.0105              NaN
+  1000000  2 0.0010 0.0164   0.0622      0.0311 0.0328    0.0317          31.1788
+  1000000  4 0.0010 0.0172   0.0592      0.0148 0.0688    0.0678          22.1880
+  1000000  8 0.0010 0.0271   0.0376      0.0047 0.2165    0.2154          30.2338
+ 10000000  1 0.0183 0.0219   0.8365      0.8365 0.0219    0.0036              NaN
+ 10000000  2 0.0183 0.0187   0.9807      0.4904 0.0374    0.0190           1.0393
+ 10000000  4 0.0183 0.0300   0.6106      0.1527 0.1200    0.1017           1.8502
+ 10000000  8 0.0183 0.0372   0.4922      0.0615 0.2978    0.2794           2.1789
+100000000  1 0.2262 0.3211   0.7044      0.7044 0.3211    0.0949              NaN
+100000000  2 0.2262 0.1715   1.3191      0.6595 0.3429    0.1168           0.5162
+100000000  4 0.2262 0.1073   2.1072      0.5268 0.4293    0.2032           0.2994
+100000000  8 0.2262 0.1003   2.2539      0.2817 0.8028    0.5766           0.3642
+
+=== Bonus: problem size to maintain E >= 0.6 as p doubles ===
+  p=2: E=0.66 >= 0.6 already at n=1e+08
+  p=4: E=0.53 < 0.6; estimated n needed ~ 1.35e+08 (1.3x current)
+  p=8: E=0.28 < 0.6; estimated n needed ~ 3.82e+08 (3.8x current)
+Figures saved to /mnt/data/reviewed/PDC-A4-23F-0722/figures
