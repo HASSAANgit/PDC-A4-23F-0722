@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+mpi/q1a_chain
+mpi/q1b_ring
+mpi/q1c_alltoall
+mpi/q2a_sum
+mpi/q2b_primes
+mpi/q2c_matvec
+.DS_Store
